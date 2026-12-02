@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zwischen Heide & Herz//Kennenlerngespraech//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26439107-c82f-4ce6-a3de-959a96ce6a6a@zwischen-heide-und-herz.de
+DTSTAMP:20261202T095037Z
+DTSTART:20261207T191500Z
+DTEND:20261207T201500Z
+SUMMARY:Kennenlernen Dominik & Berit – Zwischen Heide & Herz
+DESCRIPTION:Unverbindliches Kennenlerngespräch mit Eduard Schmal (Zwischen Heide & Herz)\n\nLink für Videoanruf: https://meet.google.com/hvk-xayf-vfv\nOder telefonisch: (DE) +49 40 8081618798 PIN: 823 458 927#\nWeitere Telefonnummern: https://tel.meet/hvk-xayf-vfv?pin=7287206536028
+LOCATION:Google Meet (https://meet.google.com/hvk-xayf-vfv)
+ORGANIZER;CN=Eduard Schmal - Zwischen Heide & Herz:mailto:hallo@zwischen-heide-und-herz.de
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
